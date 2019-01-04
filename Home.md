@@ -1,1 +1,1 @@
- 
+![a](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FlowLocalToGCS.png) 
