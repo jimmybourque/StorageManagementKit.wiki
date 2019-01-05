@@ -16,7 +16,7 @@ c) Provided a global unique name
 
 d) Authorize the service account to access the bucket
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateBucket2.png)
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateBucket4.png)
 
 
 
