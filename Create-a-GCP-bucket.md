@@ -16,6 +16,7 @@ c) Provide a name for your account
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateAccountService3.png) 
 
+Keep the service account ID. You will need this one to configure the bucket access.
 
 d) Click on "continue" without any permission
 
