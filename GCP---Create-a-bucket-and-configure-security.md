@@ -18,5 +18,11 @@ d) Authorize the service account to access the bucket
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateBucket4.png)
 
+e) Click on "Add members"
 
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateBucket5.png)
+
+f) Add the service account you have created and set the role "Storage Object Admin"
+
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateBucket6.png)
 
