@@ -30,6 +30,9 @@ If you want to use a GCP bucket, create a ![service account](https://github.com/
 
 Generate a 3-DES key
 
+```
+dotnet StorageManagementKit.Copy.dll /NewKey=my_key.dat
+```
 
  
 ## Scenario 1 - Using Google Cloud Storage
