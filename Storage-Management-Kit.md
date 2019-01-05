@@ -29,6 +29,8 @@ If you want to use a GCP bucket, create a [service account](https://github.com/j
 
 ## Preparation 2 - Generate a 3-DES key
 
+This file key must be stored in a safe place. It will be used to encrypt and decrypt files into a storage directory of cloud service. IF YOU LOST IT! YOUR LOST YOUR ABILITY TO DECRYPT YOUR FILES!
+
 ```
 dotnet StorageManagementKit.Copy.dll /NewKey=my_key.dat
 ```
