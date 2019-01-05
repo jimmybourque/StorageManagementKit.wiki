@@ -23,7 +23,7 @@ Use the command line to get the detailed help file
 
 ## Preparation 1 - Create a GCP Bucket
 
-If you want to use a GCP bucket, create a ![service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-service-account) and authorize it to your ![bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-bucket)
+If you want to use a GCP bucket, create a ![service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-service-account) and authorize it to your ![bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-bucket) to generate your file my_auth.json.
 
 
 ## Preparation 2 - Generate a 3-DES key
@@ -36,14 +36,14 @@ dotnet StorageManagementKit.Copy.dll /NewKey=my_key.dat
 ## Scenario 1 - Using Google Cloud Storage
 ![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FlowLocalToGCS.png) 
 ```
-> dotnet StorageManagementKit.Copy.dll /src=local /srcpath=E:\ /dst=gcs /dstpath=my-bucket-name /transform=secure /dstoauth=my_auth_json /filekey=my_key.dat
+> dotnet StorageManagementKit.Copy.dll /src=local /srcpath=E:\ /dst=gcs /dstpath=my-bucket-name /transform=secure /dstoauth=my_auth.json /filekey=my_key.dat
 ```
 
 
 ## Scenario 2 - Using Google Cloud Storage
 ![Flow GCS to local](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FlowGCSToLocal.png) 
 ```
-dotnet StorageManagementKit.Copy.dll /src=gcs /srcpath=my-bucket-name /dst=local /dstpath=E:\ /transform=unsecure /dstoauth=my_auth_json /filekey=my_key.dat`
+dotnet StorageManagementKit.Copy.dll /src=gcs /srcpath=my-bucket-name /dst=local /dstpath=E:\ /transform=unsecure /dstoauth=my_auth.json /filekey=my_key.dat`
 ```
 
 
