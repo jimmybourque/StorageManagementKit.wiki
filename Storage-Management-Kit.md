@@ -21,7 +21,15 @@ Use the command line to get the detailed help file
 > dotnet StorageManagementKit.Copy.dll ?
 ```
 
+## Preparation 1
+
 If you want to use a GCP bucket, create a ![service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-service-account) and authorize it to your ![bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-bucket)
+
+
+## Preparation 2
+
+Generate a 3-DES key
+
 
  
 ## Scenario 1 - Using Google Cloud Storage
