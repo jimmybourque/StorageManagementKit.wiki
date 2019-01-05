@@ -23,7 +23,7 @@ Use the command line to get the detailed help file
 
 ## Preparation 1 - Create a GCP Bucket
 
-If you want to use a GCP bucket, create a ![service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-service-account) and authorize it to your ![bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-bucket) to generate your file my_auth.json.
+If you want to use a GCP bucket, create a [service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-service-account) and authorize it to your [bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-bucket) to generate your file my_auth.json.
 
 
 ## Preparation 2 - Generate a 3-DES key
