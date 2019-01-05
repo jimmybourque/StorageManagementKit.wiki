@@ -41,7 +41,7 @@ dotnet StorageManagementKit.Copy.dll /NewKey=my_key.dat
 ```
 > dotnet StorageManagementKit.Copy.dll /src=local /srcpath=E:\ /dst=gcs /dstpath=my-bucket-name /transform=secure /dstoauth=my_auth.json /filekey=my_key.dat
 ```
-
+A folder .jboBackup will be created. If you delete it, the copy utility will copy all files on the next run.
 
 ## Scenario 2 - Using Google Cloud Storage
 ![Flow GCS to local](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FlowGCSToLocal.png) 
@@ -55,6 +55,7 @@ dotnet StorageManagementKit.Copy.dll /src=gcs /srcpath=my-bucket-name /dst=local
 ```
 dotnet StorageManagementKit.Copy.dll /src=local /srcpath=D:\ /dst=local /dstpath=E:\ /transform=secure /filekey=my_key.dat`
 ```
+A folder .jboBackup will be created. If you delete it, the copy utility will copy all files on the next run.
 
 
 ## Scenario 4 - Using Amazon S3
