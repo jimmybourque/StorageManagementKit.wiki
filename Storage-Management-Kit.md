@@ -21,7 +21,7 @@ Use the command line to get the detailed help file
 > dotnet StorageManagementKit.Copy.dll ?
 ```
 
-## Preparation 1
+## Preparation 1 - Create a GCP Bucket
 
 If you want to use a GCP bucket, create a ![service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-service-account) and authorize it to your ![bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-bucket)
 
