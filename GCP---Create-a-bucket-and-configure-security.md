@@ -2,6 +2,12 @@ This tutorial explains how to create a bucket with GCP and to configure the secu
 
 A Google Cloud Platform bucket must have a global unique name for all existing ones.
 
-a) Create a ![service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-service-account)
+a) Access to the bucket section
 
-b) ![create a bucket](https://cloud.google.com/storage/docs/creating-buckets)
+![service account](![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateBucket1.png)
+
+b) Create a new bucket
+
+![service account](![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateBucket2.png)
+
+
