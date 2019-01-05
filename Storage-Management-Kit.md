@@ -1,5 +1,3 @@
- ## Storage Management Kit
-
 The storage software kit allows you to move the content from a storage to another one. Wich this kit, you can backup your files from an on-prem file server or from a personal computer to a cloud based storage solution.
 
 
