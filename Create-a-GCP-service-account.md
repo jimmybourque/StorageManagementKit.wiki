@@ -4,7 +4,7 @@ Create an account on [Google Cloud Platform](https://console.cloud.google.com). 
 
 a) After you created your account, access the service account section:
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateAccountService1.png) 
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateAccountService1.png)
 
 
 b) Create a service account
