@@ -10,4 +10,11 @@ b) Create a new bucket
 
 ![service account](![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateBucket2.png)
 
+![service account](![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateBucket3.png)
+
+c) Authorize the service account to access the bucket
+
+![service account](![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateBucket2.png)
+
+
 
