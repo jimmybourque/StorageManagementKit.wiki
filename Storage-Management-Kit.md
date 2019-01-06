@@ -54,7 +54,7 @@ dotnet StorageManagementKit.Copy.dll /src=gcs /srcpath=my-bucket-name /dst=local
 ```
 dotnet StorageManagementKit.Copy.dll /src=local /srcpath=D:\ /dst=local /dstpath=E:\ /transform=secure /filekey=my_key.dat`
 ```
-A folder .jboBackup will be created. If you delete it, the copy utility will copy all files on the next run.
+A folder named .smk-hive will be created. If you delete it, the copy utility will copy all files on the next run.
 
 
 ## Scenario 4 - Using Amazon S3
@@ -64,5 +64,5 @@ dotnet StorageManagementKit.Copy.dll /src=local /srcpath=D:\ /dst=s3 /dstpath=my
 ```
 
 ## Please note this..
-1. A folder .jboBackup will be created. If you delete it, the copy utility will copy all files on the next run and recreate it. Don't delete it!
-2. If you create a folder _jboBackup at the root of the folder, it will be ignored by the copy process. This folder can be used to stored the Storage Management Kit bins and logs files.
+1. A folder named .smk-hive will be created. If you delete it, the copy utility will copy all files on the next run and recreate it. Don't delete it!
+2. If you create a folder _smk-bin at the root of the folder, it will be ignored by the copy process. This folder can be used to stored the Storage Management Kit bins and logs files.
