@@ -1,7 +1,9 @@
 ## Check level
 
+This argument can only be considered when the source is set to 'local' (**/src=local**)
+
 ```
-This argument can only be considered when source is 'local'
+Use the argument /Check=[level]
 ```
 
 You can choose the appropriate check level in consideration of the impact and reliability.
