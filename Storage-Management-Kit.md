@@ -22,12 +22,14 @@ Use the command line to get the detailed help file
 > dotnet StorageManagementKit.Copy.dll ?
 ```
 
-## Preparation 1 - Create a GCP Bucket
+## Prerequisites
+
+### Preparation 1 - Create a GCP Bucket
 
 If you want to use a GCP bucket, create a [service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-service-account) and authorize it to your [bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-bucket) to generate your file my_auth.json.
 
 
-## Preparation 2 - Generate a 3-DES key
+### Preparation 2 - Generate a 3-DES key
 
 This file key must be stored in a safe place. It will be used to encrypt and decrypt files into a storage directory of cloud service. IF YOU LOST IT! YOUR LOST YOUR ABILITY TO DECRYPT YOUR FILES!
 
@@ -35,21 +37,22 @@ This file key must be stored in a safe place. It will be used to encrypt and dec
 dotnet StorageManagementKit.Copy.dll /NewKey=my_key.dat
 ```
 
- 
-## Scenario 1 - Using Google Cloud Storage
+## Strategies
+
+### Scenario 1 - Using Google Cloud Storage
 ![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FlowLocalToGCS.png) 
 ```
 > dotnet StorageManagementKit.Copy.dll /src=local /srcpath=E:\ /dst=gcs /dstpath=my-bucket-name /transform=secure /dstoauth=my_auth.json /filekey=my_key.dat
 ```
 
-## Scenario 2 - Using Google Cloud Storage
+### Scenario 2 - Using Google Cloud Storage
 ![Flow GCS to local](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FlowGCSToLocal.png) 
 ```
 dotnet StorageManagementKit.Copy.dll /src=gcs /srcpath=my-bucket-name /dst=local /dstpath=E:\ /transform=unsecure /dstoauth=my_auth.json /filekey=my_key.dat`
 ```
 
 
-## Scenario 3 - Using Local Storage
+### Scenario 3 - Using Local Storage
 ![Flow local to local](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FlowLocalToLocal.png) 
 ```
 dotnet StorageManagementKit.Copy.dll /src=local /srcpath=D:\ /dst=local /dstpath=E:\ /transform=secure /filekey=my_key.dat`
@@ -57,7 +60,7 @@ dotnet StorageManagementKit.Copy.dll /src=local /srcpath=D:\ /dst=local /dstpath
 A folder named .smk-hive will be created. If you delete it, the copy utility will copy all files on the next run.
 
 
-## Scenario 4 - Using Amazon S3
+### Scenario 4 - Using Amazon S3
 ![Flow local to S3](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FlowLocalToS3.png) 
 ```
 dotnet StorageManagementKit.Copy.dll /src=local /srcpath=D:\ /dst=s3 /dstpath=my-bucket-name /transform=secure /dstoauth=my_auth_json /filekey=my_key.dat`
