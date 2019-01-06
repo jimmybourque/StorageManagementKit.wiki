@@ -14,4 +14,4 @@ The cleaning mode involve to delete all objects stored into the destination repo
 
 # How it works?
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/NoCleaning.png)
+![NoCleaningSequence](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/NoCleaning.png)
