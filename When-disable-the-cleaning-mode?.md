@@ -1,0 +1,1 @@
+The cleaning mode involve to delete all objects stored into the destination repository that no more exist from the source repository. This mechanism ensures that the destination is a real mirror with the source repository. In according of you need, maybe the cleaning is not wanted by your backup strategy. 
