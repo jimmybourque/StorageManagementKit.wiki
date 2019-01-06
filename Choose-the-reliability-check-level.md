@@ -13,8 +13,11 @@ You can choose the appropriate check level in consideration of the impact and re
 
 # How it works?
 
+## When you choose the argument /Check=ArchiveFlag
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/Sequence-Check-ArchiveFlag.png)
 
+## When you choose the argument /Check=LocalMD5
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/Sequence-Check-LocalMD5.png)
 
+## When you choose the argument /Check=RemoteMD5
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/Sequence-Check-RemoteMD5.png)
