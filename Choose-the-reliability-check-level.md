@@ -13,4 +13,4 @@ You can choose the appropriate check level in consideration of the impact and re
 
 # How it works?
 
-![Workflow-ArchiveFlag](https://github.com/jimmybourque/StorageManagementKit/tree/master/Doc/Images/Sequence-Check-ArchiveFlag.png)
+![](https://github.com/jimmybourque/StorageManagementKit/tree/master/Doc/Images/Sequence-Check-ArchiveFlag.png)
