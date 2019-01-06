@@ -1,7 +1,7 @@
 ## Check level
 
 ```
-This argument can only be used when source is 'local'
+This argument can only be considered when source is 'local'
 ```
 
 You can choose the appropriate check level in consideration of the impact and reliability.
