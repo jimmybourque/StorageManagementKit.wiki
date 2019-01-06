@@ -14,3 +14,7 @@ You can choose the appropriate check level in consideration of the impact and re
 # How it works?
 
 ![](https://github.com/jimmybourque/StorageManagementKit/tree/master/Doc/Images/Sequence-Check-ArchiveFlag.png)
+
+![](https://github.com/jimmybourque/StorageManagementKit/tree/master/Doc/Images/Sequence-Check-LocalMD5.png)
+
+![](https://github.com/jimmybourque/StorageManagementKit/tree/master/Doc/Images/Sequence-Check-RemoteMD5.png)
