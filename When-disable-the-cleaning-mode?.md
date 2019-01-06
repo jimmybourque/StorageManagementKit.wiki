@@ -11,3 +11,7 @@ The cleaning mode involve to delete all objects stored into the destination repo
 
 
 [1] You can use the NTFS versionning to be able to recover a local file deleted by mistake. You can use the archive versionning if you use a cloud bucket solution.
+
+# How it works?
+
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/NoCleaning.png)
