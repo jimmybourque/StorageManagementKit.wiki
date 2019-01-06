@@ -1,4 +1,8 @@
-## Check level (when /src=local is used)
+## Check level
+
+```
+This argument can only be used when source is 'local'
+```
 
 You can choose the appropriate check level in consideration of the impact and reliability.
 3 levels of check level is supported. Each one has advantages and disadvantages. You have to consider each scenario before to choose the level you want.
