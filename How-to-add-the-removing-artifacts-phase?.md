@@ -15,4 +15,4 @@ There is no possible artifact on any cloud bucket repositories because the valid
 
 ## How it works?
 
-![Archive Flag Sequence](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/Sequence-Check-RemoveArtifacts.png)
+![Remove Artifacts Sequence](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/Sequence-Check-RemoveArtifacts.png)
