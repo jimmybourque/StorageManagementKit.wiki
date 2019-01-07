@@ -57,7 +57,7 @@ dotnet StorageManagementKit.Copy.dll /src=gcs /srcpath=my-bucket-name /srcapikey
 ### Scenario 3 - Using Local Storage
 ![Flow local to local](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FlowLocalToLocal.png) 
 ```
-dotnet StorageManagementKit.Copy.dll /src=local /srcpath=D:\ /dst=local /dstpath=E:\ /transform=secure /filekey=my_key.dat`
+dotnet StorageManagementKit.Copy.dll /src=local /srcpath=D:\ /dst=local /dstpath=E:\ /transform=secure /cryptokey=my_key.dat`
 ```
 A folder named .smk-hive will be created. If you delete it, the copy utility will copy all files on the next run.
 
