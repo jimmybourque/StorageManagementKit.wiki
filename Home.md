@@ -63,7 +63,6 @@ A folder named .smk-hive will be created. If you delete it, the copy utility wil
 
 
 ### Scenario 4 - Using Amazon S3
-```This scenario is in development```
 ![Flow local to S3](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FlowLocalToS3.png) 
 ```
 dotnet StorageManagementKit.Copy.dll /src=local /srcpath=D:\ /dst=s3 /dstpath=my-bucket-name /dstapikey=my_api_key_file /transform=secure /cryptokey=my_key.dat`
