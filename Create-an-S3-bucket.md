@@ -10,7 +10,7 @@ b) Create a new bucket
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateBucket2.png)
 
-c) Provide a global unique name and the region where it will be stored
+c) Provide a bucket name
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateBucket3.png)
 
