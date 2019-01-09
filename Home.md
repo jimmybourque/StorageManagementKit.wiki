@@ -71,3 +71,5 @@ dotnet StorageManagementKit.Copy.dll /src=local /srcpath=D:\ /dst=s3 /dstpath=my
 ## Please note this..
 1. A folder named .smk-hive will be created. If you delete it, the copy utility will copy all files on the next run and recreate it. Don't delete it!
 2. If you create a folder _smk-bin at the root of the folder, it will be ignored by the copy process. This folder can be used to stored the Storage Management Kit bins and logs files.
+
+![Flow local to S3](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FolderSample.png) 
