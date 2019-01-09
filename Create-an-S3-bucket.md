@@ -1,4 +1,4 @@
-This tutorial explains how to create a bucket with S3 and to configure the security access
+This tutorial explains how to create a bucket with Amazon S3.
 
 An Amazon bucket must have a global unique name for all existing ones.
 
