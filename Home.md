@@ -62,7 +62,7 @@ A folder named .smk-hive will be created. If you delete it, the copy utility wil
 dotnet StorageManagementKit.Copy.dll /src=local /srcpath=D:\ /dst=s3 /dstpath=my-bucket-name /dstapikey=my_api_key_file /transform=secure /cryptokey=my_key.dat`
 ```
 
-## Example of a run...
+## Example
 ![Run sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/RunSample1.png) 
 
 ## Please note this..
