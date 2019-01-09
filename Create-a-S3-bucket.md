@@ -1,31 +1,29 @@
-This tutorial explains how to create a bucket with GCP and to configure the security access
+This tutorial explains how to create a bucket with S3 and to configure the security access
 
-A Google Cloud Platform bucket must have a global unique name for all existing ones.
+An Amazon bucket must have a global unique name for all existing ones.
 
-a) Access to the bucket section
+a) Go to the S3 section
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateBucket1.png)
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateBucket1.png)
 
 b) Create a new bucket
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateBucket2.png)
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateBucket2.png)
 
-c) Provided a global unique name
+c) Provided a global unique name and the region where it will be stored
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateBucket3.png)
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateBucket3.png)
 
-d) Authorize the service account to access the bucket
+d) Enable the versioning (strongly recommended)
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateBucket4.png)
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateBucket4.png)
 
-e) Click on "Add members"
+e) Apply the recommended ACL restrictions
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateBucket5.png)
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateBucket5.png)
 
-f) Add the service account you have created and set the role "Storage Object Admin"
+f) Complete the creation
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateBucket6.png)
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateBucket5.png)
 
-Click on the button "Add"
-
-Now, your service account has a read/write access to the bucket.
+Your bucket is now created
