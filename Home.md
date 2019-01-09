@@ -24,14 +24,7 @@ Use the command line to get the detailed help file
 > dotnet StorageManagementKit.Copy.dll ?
 ```
 
-## Prerequisites
-
-### Preparation 1 - Create a GCP Bucket
-
-If you want to use a GCP bucket, create a [service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-service-account) and authorize it to your [bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-bucket) to generate your file my_auth.json.
-
-
-### Preparation 2 - Generate a 3-DES key
+### Preparation - Generate a 3-DES key
 
 This file key must be stored in a safe place. It will be used to encrypt and decrypt files into a storage directory of cloud service. IF YOU LOST IT! YOUR LOST YOUR ABILITY TO DECRYPT YOUR FILES!
 
@@ -42,12 +35,16 @@ dotnet StorageManagementKit.Copy.dll /NewKey=my_key.dat
 ## Strategies
 
 ### Scenario 1 - Using Google Cloud Storage
+To stored your files in GCP, create a [service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-service-account) and authorize it to your [bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-bucket) to generate your file my_auth.json.
+
 ![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FlowLocalToGCS.png) 
 ```
 > dotnet StorageManagementKit.Copy.dll /src=local /srcpath=E:\ /dst=gcs /dstpath=my-bucket-name /dstapikey=my_auth.json /transform=secure /cryptokey=my_key.dat
 ```
 
 ### Scenario 2 - Using Google Cloud Storage
+To stored your files in GCP, create a [service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-service-account) and authorize it to your [bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-bucket) to generate your file my_auth.json.
+
 ![Flow GCS to local](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FlowGCSToLocal.png) 
 ```
 dotnet StorageManagementKit.Copy.dll /src=gcs /srcpath=my-bucket-name /srcapikey=my_auth.json /dst=local /dstpath=E:\ /transform=unsecure /cryptokey=my_key.dat`
