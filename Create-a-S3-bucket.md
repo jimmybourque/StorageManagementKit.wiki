@@ -24,6 +24,6 @@ e) Apply the recommended ACL restrictions
 
 f) Complete the creation
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateBucket5.png)
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateBucket6.png)
 
 Your bucket is now created
