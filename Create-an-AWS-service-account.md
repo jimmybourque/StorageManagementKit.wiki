@@ -10,39 +10,35 @@ Click on the services link, and type ```IAM``` to access the user and policies s
 
 b) Create a service account
 
-At the left, click on ```Policies``` and then, on the ```Create policy```.
+At the left, click on ```Users``` and then, on the ```Add user```.
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy2.png) 
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService2.png) 
 
-c) Define the services ```S3``` and select the option ```All S3 actions```
+c) Define the user name and select the option ```Programmatic access```
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy3.png) 
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService3.png) 
 
-d) Define the ARNs (Amazon Resource Name) 
+d) Attach the existing policy you have create
 
-You need to scope the access for a specific resource as below (the bucket)
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService4.png) 
 
-Bucket:
+e) AWS has generated an API key
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy4.png) 
+Keep these values now!
 
-Object:
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService5.png) 
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy5.png) 
+f) Create a json file with this payload
 
-e) The configuration should look like this
+Replace the data with your values
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy6.png) 
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService6.png) 
 
-Then, click on the ```Preview Policy```
+To define the region, you need to fill the value in according to the bucket location and the matching value.
 
-f) Define the policy name
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountServiceRegion.png) 
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy7.png) 
+g) Your user is created
 
-Then, click on the```Create policy```
-
-g) You can find your policy by filling its name in the filter box
-
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy8.png) 
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService6.png) 
 
