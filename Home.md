@@ -6,3 +6,8 @@ The kit integrates cloud services of _Google Cloud Bucket Storage (GCS)_ and _Am
 
 To compile the source code, you must install .Net Core 2.0
 
+## Tools
+
+1. [Copy](https://github.com/jimmybourque/StorageManagementKit/wiki/Copy-utility)
+
+2. [Recover](https://github.com/jimmybourque/StorageManagementKit/wiki/Recover-utility)
