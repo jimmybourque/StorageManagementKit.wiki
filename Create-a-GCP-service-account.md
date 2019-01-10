@@ -38,4 +38,4 @@ h) Complete the creation by clicking on "Done"
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateAccountService7.png) 
 
-
+It's now the time to ![create your bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-bucket).
