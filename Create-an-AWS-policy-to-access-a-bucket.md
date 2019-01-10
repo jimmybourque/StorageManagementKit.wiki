@@ -46,3 +46,4 @@ g) You can find your policy by filling its name in the filter box
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy8.png) 
 
+h) It's the time to create your [service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-AWS-service-account)
