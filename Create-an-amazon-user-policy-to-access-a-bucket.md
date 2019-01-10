@@ -32,11 +32,13 @@ e) The configuration should look like this
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy6.png) 
 
-Then, click on ```Preview Policy```
+Then, click on the ```Preview Policy```
 
 f) Define the policy name
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy7.png) 
+
+Then, click on the```Create policy```
 
 g) You can find your policy by filling its name in the filter box
 
