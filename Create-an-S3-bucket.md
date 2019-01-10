@@ -26,4 +26,4 @@ f) Complete the creation
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateBucket6.png)
 
-Your bucket is now created
+Your bucket is now created. It's now the time to [create a policy](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-AWS-policy-to-access-a-bucket) to allow access to the bucket.
