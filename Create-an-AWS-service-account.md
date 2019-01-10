@@ -6,7 +6,7 @@ a) Access the service account section
 
 Click on the services link, and type ```IAM``` to access the user and policies section.
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy1.png)
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService1.png)
 
 b) Create a service account
 
