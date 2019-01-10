@@ -2,7 +2,7 @@ This tutorial explains how to create a service account with AWS
 
 Create an account on [Amazon](https://aws.amazon.com/free). By creating your first account, you will have access to free resources. You must use your credit card to complete the registration. Be careful, a lot of resources are not free.
 
-a) After you created your account, access the service account section:
+a) After you created your account, access the service account section
 
 Click on the services link, and type ```IAM``` to access the user and policies section.
 
