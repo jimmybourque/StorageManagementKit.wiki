@@ -23,9 +23,11 @@ d) Define the ARNs (Amazon Resource Name)
 You need to scope the access for a specific resource as below (the bucket);
 
 Bucket:
+
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy4.png) 
 
 Object:
+
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy5.png) 
 
 e) The configuration should look like this
