@@ -20,7 +20,7 @@ c) Define the services ```S3``` and select the option ```All S3 actions```
 
 d) Define the ARNs (Amazon Resource Name) 
 
-You need to scope the access to the bucket as below;
+You need to scope the access for a specific resource as below (the bucket);
 
 Bucket:
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy4.png) 
