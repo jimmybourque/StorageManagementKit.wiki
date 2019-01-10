@@ -24,6 +24,10 @@ d) Attach the existing policy you have create
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService4.png) 
 
+Then, click on ```Next: Tags```
+Then, click on ```Next: Review```
+then, click on ```Create user```
+
 e) AWS has generated an API key
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService5.png) 
