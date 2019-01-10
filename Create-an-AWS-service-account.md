@@ -18,6 +18,8 @@ c) Define the user name and select the option ```Programmatic access```
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService3.png) 
 
+Then, click on ```Next: permission```
+
 d) Attach the existing policy you have create
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService4.png) 
