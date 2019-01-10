@@ -10,7 +10,7 @@ Click on the services link, and type ```IAM``` to access the user and policies s
 
 b) Create a service account
 
-At the left, click on ```Users``` and then, on the ```Add user```.
+At the left, click on ```Users``` and then, on ```Add user```.
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService2.png) 
 
