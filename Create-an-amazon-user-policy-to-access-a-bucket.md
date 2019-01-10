@@ -14,13 +14,9 @@ At the left, click on ```Policies``` and then, on the ```Create policy```.
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy2.png) 
 
-Then, click on ```Preview Policy```
-
-c) Define the bucket name and select the option "All S3 actions"
+c) Define the bucket name and select the option ```All S3 actions```
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy3.png) 
-
-Keep the service account ID. You will need this one to configure the bucket access.
 
 d) Define the ARNs (Amazon Resource Name) 
 
@@ -35,6 +31,8 @@ Object:
 e) The configuration should look like this
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy6.png) 
+
+Then, click on ```Preview Policy```
 
 f) Define the policy name
 
