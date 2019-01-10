@@ -20,7 +20,7 @@ c) Define the services ```S3``` and select the option ```All S3 actions```
 
 d) Define the ARNs (Amazon Resource Name) 
 
-You need to scope the access for a specific resource as below (the bucket);
+You need to scope the access for a specific resource as below (the bucket)
 
 Bucket:
 
