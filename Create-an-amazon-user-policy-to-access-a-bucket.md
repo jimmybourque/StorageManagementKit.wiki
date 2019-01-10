@@ -14,7 +14,7 @@ At the left, click on ```Policies``` and then, on the ```Create policy```.
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy2.png) 
 
-c) Define the bucket name and select the option ```All S3 actions```
+c) Define the services ```S3``` and select the option ```All S3 actions```
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy3.png) 
 
