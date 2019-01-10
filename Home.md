@@ -62,7 +62,7 @@ A folder named .smk-hive will be created. If you delete it, the copy utility wil
 dotnet StorageManagementKit.Copy.dll /src=local /srcpath=D:\ /dst=s3 /dstpath=my-bucket-name /dstapikey=my_api_key_file /transform=secure /cryptokey=my_key.dat`
 ```
 
-To stored your files in AWS, create a [bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-S3-bucket) and create a service account to access you [bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-bucket) to generate your file my_auth.json.
+To stored your files in AWS, create a [bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-S3-bucket) and create a [service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-AWS-service-account) to generate your file my_auth.json to access your bucket.
 
 ## Example
 ![Run sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/RunSample1.png) 
