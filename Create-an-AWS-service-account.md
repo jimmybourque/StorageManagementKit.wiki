@@ -34,6 +34,8 @@ e) AWS has generated an API key
 
 Keep these values now!
 
+Then, click on ```Close```
+
 f) Create a json file with this payload
 
 Replace the data with your values
