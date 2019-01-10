@@ -24,9 +24,9 @@ d) Attach the existing policy you have create
 
 e) AWS has generated an API key
 
-Keep these values now!
-
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService5.png) 
+
+Keep these values now!
 
 f) Create a json file with this payload
 
@@ -40,5 +40,5 @@ To define the region, you need to fill the value in according to the bucket loca
 
 g) Your user is created
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService6.png) 
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService7.png) 
 
