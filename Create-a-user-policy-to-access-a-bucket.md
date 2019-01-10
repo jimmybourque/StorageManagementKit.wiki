@@ -8,14 +8,13 @@ Click on the services link, and type ```IAM``` to access the user and policies s
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy1.png)
 
-Then, click on ```Preview Policy```
-
 b) Create a service account
 
-At the left, click on "Policies" and then, on the "Create policy".
+At the left, click on ```Policies``` and then, on the ```Create policy```.
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy2.png) 
 
+Then, click on ```Preview Policy```
 
 c) Define the bucket name and select the option "All S3 actions"
 
