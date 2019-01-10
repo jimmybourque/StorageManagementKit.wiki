@@ -4,10 +4,11 @@ Create an account on [Amazon](https://aws.amazon.com/free). By creating your fir
 
 a) After you created your account, access the service account section:
 
-Click on the services link, and type "IAM" to access the user and policies section.
+Click on the services link, and type ```IAM``` to access the user and policies section.
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy1.png)
 
+Then, click on the ```Preview Policy```
 
 b) Create a service account
 
