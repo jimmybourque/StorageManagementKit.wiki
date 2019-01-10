@@ -8,7 +8,7 @@ Click on the services link, and type ```IAM``` to access the user and policies s
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy1.png)
 
-Then, click on the ```Preview Policy```
+Then, click on ```Preview Policy```
 
 b) Create a service account
 
