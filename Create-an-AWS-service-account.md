@@ -32,9 +32,8 @@ e) AWS has generated an API key
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService5.png) 
 
-Keep these values now!
-
-Then, click on ```Close```
+1. Keep these values now!
+1. Then, click on ```Close```
 
 f) Create a json file with this payload
 
