@@ -10,3 +10,11 @@ The "Recover" utility has a simple architecture :
 1. You have provided where the file must be recovered
 
 ![Recover flow from bucket](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/RecoverOrganicArchitecture.png) 
+
+You can use this utility to recover a local deleted file or an old version of a modified file. By using the command line switches, you can choose the source and where the file must be restored.
+
+
+Use the command line to get the detailed help file
+```
+> dotnet StorageManagementKit.Recover.dll ?
+```
