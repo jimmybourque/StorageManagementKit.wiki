@@ -5,7 +5,7 @@ The recover utility gives you a way to restore a file stored in a bucket. If you
 The "Recover" utility has a simple architecture :
 
 1. You have a bucket located in a cloud storage
-1. You have identified the object name to recover; it's the path and file name
+1. You have identified the object name to be recovered; it's the path and file name
 1. The transformation is built-in set to decrypt the file
 1. You have provided where the file must be recovered
 
