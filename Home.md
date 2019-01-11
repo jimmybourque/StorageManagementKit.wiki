@@ -11,3 +11,5 @@ To compile the source code, you must install .Net Core 2.0
 1. [Copy](https://github.com/jimmybourque/StorageManagementKit/wiki/Copy-utility)
 
 2. [Recover](https://github.com/jimmybourque/StorageManagementKit/wiki/Recover-utility)
+
+You can write your own source and destination repositories by implementing the ```IRepositorySource``` and ```IRepositoryDestination``` interfaces.
