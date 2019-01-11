@@ -34,4 +34,4 @@ Use the command line to get the detailed help file
 ```
 
 ## Example
-![Run sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/RunSample1.png) 
+![Run sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/RecoverRunSample1.png) 
