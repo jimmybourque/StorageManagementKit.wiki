@@ -24,7 +24,7 @@ Use the command line to get the detailed help file
 ### Scenario 1 - Using Google Cloud Storage
 ![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FlowLocalToGCS.png) 
 ```
-> dotnet StorageManagementKit.Copy.dll /src=local /srcpath=E:\ /dst=gcs /dstpath=my-bucket-name /dstapikey=my_auth.json /transform=secure /cryptokey=my_key.dat
+> dotnet StorageManagementKit.Copy.dll /src=gcs /srcpath=my-bucket /srcfile=folder1/file1.txt /dstapikey=my_auth.json /cryptokey=my_key.dat /dstfile=C:\Temp\file1.txt
 ```
 
 ## Strategies
