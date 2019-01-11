@@ -27,8 +27,6 @@ Use the command line to get the detailed help file
 > dotnet StorageManagementKit.Recover.dll /src=gcs /srcpath=my-bucket /srcfile=folder1/file1.txt /dstapikey=my_auth.json /cryptokey=my_key.dat /dstfile=C:\Temp\file1.txt
 ```
 
-## Strategies
-
 ### Scenario 2 - Using Amazon S3
 ![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/RecoverFlowFromS3.png) 
 ```
