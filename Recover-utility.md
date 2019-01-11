@@ -2,10 +2,10 @@ The recover utility gives you a way to restore a file stored in a bucket. If you
 
 ## Architecture
 
-The "Recover" utility has a flexible architecture :
+The "Recover" utility has a simple architecture :
 
-1. You have a repository like as a folder or a bucket located in a cloud storage
-1. The source is now identified
+1. You have a bucket located in a cloud storage
+1. You have identified the object name to recover. It's a 
 1. Determines if you want to encrypt of decrypt objects into the source
 1. You have a repository located in a folder or a cloud storage
 
