@@ -12,4 +12,4 @@ To compile the source code, you must install .Net Core 2.0
 
 2. [Recover](https://github.com/jimmybourque/StorageManagementKit/wiki/Recover-utility)
 
-You can write your own source and destination repositories by implementing the ```IRepositorySource``` and ```IRepositoryDestination``` interfaces. In that way, you can pull new classes to improve this open source project.
+You can write your own source and destination repositories by implementing the ```IRepositorySource```, ```IRepositoryDestination``` or other interfaces. In that way, you can pull new classes to improve this open source project.
