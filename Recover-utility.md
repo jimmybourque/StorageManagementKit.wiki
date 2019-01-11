@@ -18,3 +18,19 @@ Use the command line to get the detailed help file
 ```
 > dotnet StorageManagementKit.Recover.dll ?
 ```
+
+## Strategies
+
+### Scenario 1 - Using Google Cloud Storage
+![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FlowLocalToGCS.png) 
+```
+> dotnet StorageManagementKit.Copy.dll /src=local /srcpath=E:\ /dst=gcs /dstpath=my-bucket-name /dstapikey=my_auth.json /transform=secure /cryptokey=my_key.dat
+```
+
+## Strategies
+
+### Scenario 2 - Using Amazon S3
+![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FlowLocalToGCS.png) 
+```
+> dotnet StorageManagementKit.Copy.dll /src=local /srcpath=E:\ /dst=gcs /dstpath=my-bucket-name /dstapikey=my_auth.json /transform=secure /cryptokey=my_key.dat
+```
