@@ -6,7 +6,7 @@ The "Recover" utility has a simple architecture :
 
 1. You have a bucket located in a cloud storage
 1. You have identified the object name to recover; it's the path and file name
-1. You have provided where the file must be recovered
 1. The transformation is built-in set to decrypt the file
+1. You have provided where the file must be recovered
 
 ![Recover flow from bucket](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/RecoverOrganicArchitecture.png) 
