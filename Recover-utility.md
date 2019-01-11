@@ -5,9 +5,7 @@ The recover utility gives you a way to restore a file stored in a bucket. If you
 The "Recover" utility has a simple architecture :
 
 1. You have a bucket located in a cloud storage
-1. You have identified the object name to recover. It's a 
-1. Determines if you want to encrypt of decrypt objects into the source
-1. You have a repository located in a folder or a cloud storage
-
+1. You have identified the object name to recover; it's the path and file name.
+1. You have provided where the file must be recovered
 
 ![Recover flow from bucket](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/RecoverOrganicArchitecture.png) 
