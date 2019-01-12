@@ -9,9 +9,8 @@ Use the command line to get the detailed help
 ![Run sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkKeyGenRunSample1.png) 
 
 ## Please note this..
-1. Keep your key file in a secure location. Never expose your file to anyone. It is suggested to print out the file and to keep it in a safe location.
-1. Your key file is the only way you have to decrypt your personal files.
 1. IF YOU LOST YOUR KEY FILE, YOU LOST YOUR SECURED FILES!
-1. If you want to keep your key file into the local directory that will be copied, stored it into the ```_smk-bin``` folder
+1. Your key file is the only way you have to decrypt your personal files.
+1. Keep your key file in a secure location. Never expose your file to anyone. It is suggested to print out the file and to keep it in a safe location. If you want to keep your key file into the local directory that will be copied, stored it into the ```_smk-bin``` folder
 
 ![Folder sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FolderSample.png) 
