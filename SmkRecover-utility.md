@@ -14,7 +14,7 @@ The "Recover" utility has a simple architecture :
 You can use this utility to recover a local deleted file or an old version of a modified file. By using the command line arguments, you can choose the source and where the file must be restored.
 
 
-Use the command line to get the detailed help file
+Use the command line to get the detailed help
 ```
 > dotnet SmkRecover.dll ?
 ```
