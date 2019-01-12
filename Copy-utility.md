@@ -33,14 +33,14 @@ dotnet StorageManagementKit.Copy.dll /NewKey=my_key.dat
 ### Scenario 1 - Using Google Cloud Storage
 ![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/CopyFlowLocalToGCS.png) 
 ```
-> dotnet StorageManagementKit.Copy.dll /src=local /srcpath=E:\ /dst=gcs /dstpath=my-bucket-name /dstapikey=my_auth.json /transform=secure /cryptokey=my_key.dat
+> dotnet SmkCopy.dll /src=local /srcpath=E:\ /dst=gcs /dstpath=my-bucket-name /dstapikey=my_auth.json /transform=secure /cryptokey=my_key.dat
 ```
 To store your files in GCP, create a [service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-service-account) and authorize it to your [bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-bucket) to generate your file ```my_auth.json``` by using the copy utility.
 
 ### Scenario 2 - Using Google Cloud Storage
 ![Flow GCS to local](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/CopyFlowGCSToLocal.png) 
 ```
-dotnet StorageManagementKit.Copy.dll /src=gcs /srcpath=my-bucket-name /srcapikey=my_auth.json /dst=local /dstpath=E:\ /transform=unsecure /cryptokey=my_key.dat`
+dotnet SmkCopy.dll /src=gcs /srcpath=my-bucket-name /srcapikey=my_auth.json /dst=local /dstpath=E:\ /transform=unsecure /cryptokey=my_key.dat`
 ```
 
 
@@ -55,7 +55,7 @@ A folder named .smk-hive will be created. If you delete it, the copy utility wil
 ### Scenario 4 - Using Amazon S3
 ![Flow local to S3](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/CopyFlowLocalToS3.png) 
 ```
-dotnet StorageManagementKit.Copy.dll /src=local /srcpath=D:\ /dst=s3 /dstpath=my-bucket-name /dstapikey=my_api_key_file /transform=secure /cryptokey=my_key.dat`
+dotnet SmkCopy.dll /src=local /srcpath=D:\ /dst=s3 /dstpath=my-bucket-name /dstapikey=my_api_key_file /transform=secure /cryptokey=my_key.dat`
 ```
 
 To store your files in AWS, create a [bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-S3-bucket) and create a [service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-AWS-service-account) to generate your file ```my_auth.json``` to access your bucket by using the copy utility.
