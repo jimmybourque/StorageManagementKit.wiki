@@ -20,9 +20,9 @@ Use the command line to get the detailed help
 > dotnet SmkCopy.dll ?
 ```
 
-## Preparation - Generate a 3-DES key
+## Preparation
 
-[Generate my own 3-DES encryption key](https://github.com/jimmybourque/StorageManagementKit/wiki/SmkKeyGen-utility)
+[Generate my 3-DES encryption key](https://github.com/jimmybourque/StorageManagementKit/wiki/SmkKeyGen-utility)
 
 ## Strategies
 
