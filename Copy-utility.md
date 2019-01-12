@@ -17,7 +17,7 @@ By example, you can use this utility for a backup strategy solution or a file se
 
 Use the command line to get the detailed help file
 ```
-> dotnet StorageManagementKit.Copy.dll ?
+> dotnet SmkCopy.dll ?
 ```
 
 ### Preparation - Generate a 3-DES key
