@@ -1,4 +1,4 @@
-## Copy utility
+## SmkCopy utility
 
 This argument can only be considered when the source is set to 'local' (```/src=local```)
 
