@@ -69,5 +69,6 @@ To store your files in AWS, create a [bucket](https://github.com/jimmybourque/St
 
 ![Folder sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FolderSample.png) 
 
-## Suggested documentations
-1. [When-to-disable-the-cleaning-phase?](https://github.com/jimmybourque/StorageManagementKit/wiki/When-to-disable-the-cleaning-phase%3F)
+## Suggested documentation
+1. [When to disable the cleaning phase?](https://github.com/jimmybourque/StorageManagementKit/wiki/When-to-disable-the-cleaning-phase%3F)
+1. [Which reliability check to choose?](https://github.com/jimmybourque/StorageManagementKit/wiki/Which-reliability-check-to-choose%3F)
