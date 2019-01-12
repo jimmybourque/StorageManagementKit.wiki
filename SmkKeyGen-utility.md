@@ -2,13 +2,13 @@ The utility must be used once time to generate your private 3-DES encryption key
 
 Use the command line to get the detailed help
 ```
-> dotnet SmkKeyGen.dll ?
+> dotnet smkkeygen.dll ?
 ```
 
 ## Example
 
 ```
-dotnet smkkeyGen.dll /file=C:\temp\mykey.key
+dotnet smkkeygen.dll /file=C:\temp\mykey.key
 ```
 
 ![Run sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkKeyGenRunSample1.png) 
