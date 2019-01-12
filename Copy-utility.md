@@ -10,7 +10,7 @@ The "Copy" utility has a flexible architecture :
 1. You have a repository located in a folder or a cloud storage
 
 
-![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/CopyOrganicArchitecture.png) 
+![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkCopyOrganicArchitecture.png) 
 
 By example, you can use this utility for a backup strategy solution or a file server synchronization tool. Otherwise, you could use it to recover a backup from the a cloud storage. By using the command line arguments, you can choose the source, the transformation and the destination as you need.
 
@@ -31,21 +31,21 @@ dotnet SmkKeyGen.dll /File=my_key.dat
 ## Strategies
 
 ### Scenario 1 - Using Google Cloud Storage
-![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/CopyFlowLocalToGCS.png) 
+![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkCopyFlowLocalToGCS.png) 
 ```
 > dotnet SmkCopy.dll /src=local /srcpath=E:\ /dst=gcs /dstpath=my-bucket-name /dstapikey=my_auth.json /transform=secure /cryptokey=my_key.dat
 ```
 To store your files in GCP, create a [service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-service-account) and authorize it to your [bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-a-GCP-bucket) to generate your file ```my_auth.json``` by using the copy utility.
 
 ### Scenario 2 - Using Google Cloud Storage
-![Flow GCS to local](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/CopyFlowGCSToLocal.png) 
+![Flow GCS to local](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkCopyFlowGCSToLocal.png) 
 ```
 dotnet SmkCopy.dll /src=gcs /srcpath=my-bucket-name /srcapikey=my_auth.json /dst=local /dstpath=E:\ /transform=unsecure /cryptokey=my_key.dat`
 ```
 
 
 ### Scenario 3 - Using Local Storage
-![Flow local to local](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/CopyFlowLocalToLocal.png) 
+![Flow local to local](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkCopyFlowLocalToLocal.png) 
 ```
 dotnet SmkCopy.dll /src=local /srcpath=D:\ /dst=local /dstpath=E:\ /transform=secure /cryptokey=my_key.dat`
 ```
@@ -53,7 +53,7 @@ A folder named .smk-hive will be created. If you delete it, the copy utility wil
 
 
 ### Scenario 4 - Using Amazon S3
-![Flow local to S3](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/CopyFlowLocalToS3.png) 
+![Flow local to S3](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkCopyFlowLocalToS3.png) 
 ```
 dotnet SmkCopy.dll /src=local /srcpath=D:\ /dst=s3 /dstpath=my-bucket-name /dstapikey=my_api_key_file /transform=secure /cryptokey=my_key.dat`
 ```
@@ -61,7 +61,7 @@ dotnet SmkCopy.dll /src=local /srcpath=D:\ /dst=s3 /dstpath=my-bucket-name /dsta
 To store your files in AWS, create a [bucket](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-S3-bucket) and create a [service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-AWS-service-account) to generate your file ```my_auth.json``` to access your bucket by using the copy utility.
 
 ## Example
-![Run sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/CopyRunSample1.png) 
+![Run sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkCopyRunSample1.png) 
 
 ## Please note this..
 1. A folder named .smk-hive will be created. If you delete it, the copy utility will copy all files on the next run and recreate it. Don't delete it!
