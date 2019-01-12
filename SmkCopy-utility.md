@@ -72,3 +72,4 @@ To store your files in AWS, create a [bucket](https://github.com/jimmybourque/St
 ## Suggested documentation
 1. [When to disable the cleaning phase?](https://github.com/jimmybourque/StorageManagementKit/wiki/When-to-disable-the-cleaning-phase%3F)
 1. [Which reliability check to choose?](https://github.com/jimmybourque/StorageManagementKit/wiki/Which-reliability-check-to-choose%3F)
+1. [The artifacts removing phase](https://github.com/jimmybourque/StorageManagementKit/wiki/The-artifacts-removing-phase)
