@@ -68,3 +68,6 @@ To store your files in AWS, create a [bucket](https://github.com/jimmybourque/St
 1. If you create a folder _smk-bin at the root of the folder, it will be ignored by the copy process. This folder can be used to stored the Storage Management Kit bins and logs files.
 
 ![Folder sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FolderSample.png) 
+
+## Suggested documentations
+1. [When-to-disable-the-cleaning-phase?](https://github.com/jimmybourque/StorageManagementKit/wiki/When-to-disable-the-cleaning-phase%3F)
