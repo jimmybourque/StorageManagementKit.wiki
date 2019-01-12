@@ -1,4 +1,4 @@
-## Copy utility
+## SmkCopy utility
 
 The utility saves all validation data into a hive. The hive is located into the folder ```.smk-hive``` at the root of the source or destination repository if you use 'local'. Instead, information's are stored as metadata for each objects stored in the cloud bucket solution.
 
