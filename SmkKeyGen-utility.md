@@ -1,15 +1,14 @@
-The copy utility is allowing you to move the content from a file storage to another one. Which this tool, you can backup your files from an on-premise file server or from a personal computer to a cloud based storage solution and vice-versa. Operations are securely done without storing any non secured file. Files can be securely stored with a client-side encryption.
+The utility must be used once time to generate your private 3-DES encryption key. Tools included in this kit will use your key file to encrypt or to decrypt your files in according to the operation you need.
 
-Use the command line to get the detailed help file
+Use the command line to get the detailed help
 ```
 > dotnet SmkKeyGen.dll ?
 ```
 
 ## Example
-![Run sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkCopyRunSample1.png) 
+![Run sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkKeyGenRunSample1.png) 
 
 ## Please note this..
-1. A folder named .smk-hive will be created. If you delete it, the copy utility will copy all files on the next run and recreate it. Don't delete it!
-2. If you create a folder _smk-bin at the root of the folder, it will be ignored by the copy process. This folder can be used to stored the Storage Management Kit bins and logs files.
-
-![Folder sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FolderSample.png) 
+1. Keep your key file in a secure location. Never expose your file to anyone. It is suggested to print out the file and to keep it in a safe location.
+1. IF YOU LOST YOUR KEY FILE, YOU LOST YOUR SECURED FILE!
+1. Your key file, is the only way you have to decrypt your personal files.
