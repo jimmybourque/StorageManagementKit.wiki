@@ -25,7 +25,7 @@ Use the command line to get the detailed help file
 This file key must be stored in a safe place. It will be used to encrypt and decrypt files into a storage directory of cloud service. IF YOU LOST IT! YOUR LOST YOUR ABILITY TO DECRYPT YOUR FILES!
 
 ```
-dotnet StorageManagementKit.Copy.dll /NewKey=my_key.dat
+dotnet SmkKeyGen.dll /File=my_key.dat
 ```
 
 ## Strategies
@@ -47,7 +47,7 @@ dotnet SmkCopy.dll /src=gcs /srcpath=my-bucket-name /srcapikey=my_auth.json /dst
 ### Scenario 3 - Using Local Storage
 ![Flow local to local](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/CopyFlowLocalToLocal.png) 
 ```
-dotnet StorageManagementKit.Copy.dll /src=local /srcpath=D:\ /dst=local /dstpath=E:\ /transform=secure /cryptokey=my_key.dat`
+dotnet SmkCopy.dll /src=local /srcpath=D:\ /dst=local /dstpath=E:\ /transform=secure /cryptokey=my_key.dat`
 ```
 A folder named .smk-hive will be created. If you delete it, the copy utility will copy all files on the next run.
 
