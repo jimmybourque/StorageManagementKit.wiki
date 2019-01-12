@@ -8,9 +8,9 @@ To compile the source code, you must install .Net Core 2.0
 
 ## Tools
 
-1. [Copy](https://github.com/jimmybourque/StorageManagementKit/wiki/Copy-utility)
-
-2. [Recover](https://github.com/jimmybourque/StorageManagementKit/wiki/Recover-utility)
+1. [SmkKeyGen](https://github.com/jimmybourque/StorageManagementKit/wiki/SmkKeyGen-utility)
+1. [SmkCopy](https://github.com/jimmybourque/StorageManagementKit/wiki/SmkCopy-utility)
+1. [SmkRecover](https://github.com/jimmybourque/StorageManagementKit/wiki/SmkRecover-utility)
 
 
 ## You're a developer?
