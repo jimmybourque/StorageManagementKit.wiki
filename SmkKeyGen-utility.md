@@ -10,5 +10,5 @@ Use the command line to get the detailed help
 
 ## Please note this..
 1. Keep your key file in a secure location. Never expose your file to anyone. It is suggested to print out the file and to keep it in a safe location.
-1. IF YOU LOST YOUR KEY FILE, YOU LOST YOUR SECURED FILE!
-1. Your key file, is the only way you have to decrypt your personal files.
+1. Your key file is the only way you have to decrypt your personal files.
+1. IF YOU LOST YOUR KEY FILE, YOU LOST YOUR SECURED FILES!
