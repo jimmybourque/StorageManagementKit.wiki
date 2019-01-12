@@ -22,11 +22,7 @@ Use the command line to get the detailed help
 
 ### Preparation - Generate a 3-DES key
 
-This file key must be stored in a safe place. It will be used to encrypt and decrypt files into a storage directory of cloud service. IF YOU LOST IT! YOUR LOST YOUR ABILITY TO DECRYPT YOUR FILES!
-
-```
-dotnet SmkKeyGen.dll /File=my_key.dat
-```
+[Create my 3-DES encryption key](https://github.com/jimmybourque/StorageManagementKit/wiki/SmkKeyGen-utility)
 
 ## Strategies
 
