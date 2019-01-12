@@ -4,7 +4,7 @@ The storage software kit allows you to move the content between many file storag
 
 The kit integrates cloud services of _Google Cloud Bucket Storage (GCS)_ and _Amazon Bucket Storage (S3)_. The organic architecture allows you to add a non supported yet of source or destination.
 
-To compile the source code, you must install .Net Core 2.0
+To compile the source code, you must install .Net Core 2.1
 
 ## Tools
 
