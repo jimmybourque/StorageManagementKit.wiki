@@ -16,7 +16,7 @@ You can use this utility to recover a local deleted file or an old version of a 
 
 Use the command line to get the detailed help file
 ```
-> dotnet StorageManagementKit.Recover.dll ?
+> dotnet SmkRecover.dll ?
 ```
 
 ## Strategies
@@ -24,13 +24,13 @@ Use the command line to get the detailed help file
 ### Scenario 1 - Using Google Cloud Storage
 ![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/RecoverFlowFromGCS.png) 
 ```
-> dotnet StorageManagementKit.Recover.dll /src=gcs /srcpath=my-bucket /srcfile=folder1/file1.txt /dstapikey=my_auth.json /cryptokey=my_key.dat /dstfile=C:\Temp\file1.txt
+> dotnet SmkRecover.dll /src=gcs /srcpath=my-bucket /srcfile=folder1/file1.txt /dstapikey=my_auth.json /cryptokey=my_key.dat /dstfile=C:\Temp\file1.txt
 ```
 
 ### Scenario 2 - Using Amazon S3
 ![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/RecoverFlowFromS3.png) 
 ```
-> dotnet StorageManagementKit.Recover.dll /src=s3 /srcpath=my-bucket /srcfile=folder1/file1.txt /dstapikey=my_auth.json /cryptokey=my_key.dat /dstfile=C:\Temp\file1.txt
+> dotnet SmkRecover.dll /src=s3 /srcpath=my-bucket /srcfile=folder1/file1.txt /dstapikey=my_auth.json /cryptokey=my_key.dat /dstfile=C:\Temp\file1.txt
 ```
 
 ## Example
