@@ -7,7 +7,7 @@ Use the command line to get the detailed help
 
 ## Example
 
-```dotnet SmkKeyGen.dll /File=C:\Temp\mykey.key```
+```dotnet smkkeyGen.dll /file=C:\temp\mykey.key```
 
 ![Run sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkKeyGenRunSample1.png) 
 
