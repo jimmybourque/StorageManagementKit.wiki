@@ -8,7 +8,11 @@ To compile the source code, you must install .Net Core 2.1
 
 ## Integrations
 
-![GCP](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/CloudServicesLogo.png)
+Tools included in this kit supports these cloud storage services :
+
+1. Google Cloud Storage by using buckets
+2. Amazon S3
+3. Azure Blob Storage by using containers
 
 ## Tools
 
