@@ -10,9 +10,9 @@ To compile the source code, you must install .Net Core 2.1
 
 Tools included in this kit supports these cloud storage services :
 
-1. Google Cloud Storage by using buckets
-2. Amazon S3
-3. Azure Blob Storage by using containers
+1. [Google Cloud Storage](https://cloud.google.com/storage) by using buckets
+2. [Amazon S3](https://aws.amazon.com/s3/) by using buckets
+3. [Azure Blob Storage](https://azure.microsoft.com/en-ca/services/storage/blobs) by using containers
 
 ## Tools
 
