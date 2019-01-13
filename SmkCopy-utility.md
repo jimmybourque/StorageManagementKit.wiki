@@ -26,6 +26,8 @@ Use the command line to get the detailed help
 
 ## Strategies
 
+**The copy utility is not designed to set both cloud services for the source and the destination at the same time.**
+
 ### Scenario 1 - Using Google Cloud Storage
 ![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkCopyFlowLocalToGCS.png) 
 ```
