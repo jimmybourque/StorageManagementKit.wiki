@@ -19,3 +19,5 @@ dotnet smkkeygen.dll /file=C:\temp\mykey.key
 1. Keep your key file in a secure location. Never expose your file to anyone. It is suggested to print out the file and to keep it in a safe location. If you want to keep your key file into the local directory that will be copied, stored it into the ```_smk-bin``` folder
 
 ![Folder sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FolderSample.png) 
+
+Now, it's the time to [copy[(https://github.com/jimmybourque/StorageManagementKit/wiki/SmkCopy-utility) your first backup!
