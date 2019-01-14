@@ -20,4 +20,4 @@ dotnet smkkeygen.dll /file=C:\temp\mykey.key
 
 ![Folder sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FolderSample.png) 
 
-Now, it's the time to [copy[(https://github.com/jimmybourque/StorageManagementKit/wiki/SmkCopy-utility) your first backup!
+Now, it's the time to [copy](https://github.com/jimmybourque/StorageManagementKit/wiki/SmkCopy-utility) your first backup!
