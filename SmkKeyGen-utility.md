@@ -14,7 +14,7 @@ dotnet smkkeygen.dll /file=C:\temp\mykey.key
 ![Run sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkKeyGenRunSample1.png) 
 
 ## Please note this..
-1. IF YOU LOST YOUR KEY FILE, YOU LOST YOUR SECURED FILES!
+1. IF YOU LOSE YOUR KEY FILE, YOU LOSE YOUR SECURED FILES!
 1. Your key file is the only way you have to decrypt your personal files.
 1. Keep your key file in a secure location. Never expose your file to anyone. It is suggested to print out the file and to keep it in a safe location. If you want to keep your key file into the local directory that will be copied, stored it into the ```_smk-bin``` folder
 
