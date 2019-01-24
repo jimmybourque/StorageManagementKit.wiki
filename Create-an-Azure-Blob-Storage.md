@@ -8,12 +8,14 @@ a) Go to the storage accounts section
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage1.png)
 
-b) Create a new bucket
+b) Blob Storage configuration
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateBucket2.png)
+Specify the storage account name, the location and the access tier SLA :
+
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage2.png)
 
 c) Provide a bucket name
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateBucket3.png)
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage3.png)
 
 d) Enable the versioning (strongly recommended)
