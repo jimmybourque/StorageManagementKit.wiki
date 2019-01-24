@@ -1,8 +1,8 @@
-This tutorial explains how to create a bucket with Amazon S3.
+This tutorial explains how to create a storage account with Azure Blob Storage.
 
-Create an account on [Amazon](https://aws.amazon.com/free). By creating your first account, you will have access to free resources. You must use your credit card to complete the registration. Be careful, a lot of resources are not free.
+Create a ```Blob``` account  on Azure. This account will give you a way to create a storage account that will be used by SMK.
 
-An Amazon bucket must have a global unique name for all existing ones.
+An Azure Blob account must have a global unique name for all existing ones.
 
 a) Go to the S3 section
 
