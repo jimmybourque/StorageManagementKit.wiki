@@ -1,12 +1,12 @@
 This tutorial explains how to create a storage account with Azure Blob Storage.
 
-Create a ```Blob``` account  on Azure. This account will give you a way to create a storage account that will be used by SMK.
+Create an ```Azure Blob Storage```. This account will give you a way to create a storage account that will be used by SMK.
 
 An Azure Blob account must have a global unique name for all existing ones.
 
-a) Go to the S3 section
+a) Go to the storage accounts section
 
-![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateBucket1.png)
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage1.png)
 
 b) Create a new bucket
 
