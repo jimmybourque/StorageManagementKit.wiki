@@ -10,8 +10,7 @@ a) Go to the storage accounts section
 
 b) Blob Storage configuration
 
-Specify the storage account name, the location and the access tier SLA :
-
+Specify the storage account name, the location and the access tier SLA. Click on the ```Review & Create``` button.
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage2.png)
 
 c) Provide a bucket name
