@@ -6,7 +6,7 @@ a) Go to the storage accounts section
 
 Then, click on the ```Add``` button
 
-> ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage1.png) <
+> ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage1.png)
 
 b) Blob Storage configuration
 
