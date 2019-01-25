@@ -4,7 +4,7 @@ An Azure Storage account must have a global unique name for all existing ones.
 
 a) Go to the storage accounts section
 
-Then, click on the ```+Add``` button
+Then, click on ```+Add```
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage1.png)
 
@@ -12,7 +12,7 @@ b) Blob Storage configuration
 
 1. Define a global unique name for your storage account.
 1. Choose the location where the files will be stored.
-1. Using the cool access tier is a good choice for a backup strategy. Read the [documentation](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blob-storage-tiers) to find the appropriate access tier for you.
+1. Using the cool access tier is a good choice for a backup strategy. Read the [documentation](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blob-storage-tiers) to find the appropriate access tier for that scenario.
 1. Click on ```Review + Create```
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage2.png)
