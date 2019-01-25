@@ -10,7 +10,7 @@ Then, click on the ```+Add``` button
 
 b) Blob Storage configuration
 
-1. Define a global unique name for you storage account.
+1. Define a global unique name for your storage account.
 1. Choose the location where the files will be stored.
 1. Using the cool access tier is a good choice for a backup strategy. Read the [documentation](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blob-storage-tiers) to find the appropriate access tier for you.
 1. Click on ```Review + Create```
