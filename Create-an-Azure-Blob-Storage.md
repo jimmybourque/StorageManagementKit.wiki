@@ -60,4 +60,4 @@ Write your connection string as follow:
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage9.png)
 
-This file will be used for both parameters ```/SrcApiKey``` or ```/DstApiKey```.
+This file will be used for both command arguments ```/SrcApiKey``` or ```/DstApiKey```.
