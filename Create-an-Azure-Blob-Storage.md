@@ -19,7 +19,7 @@ b) Blob Storage configuration
 
 c) Create the storage after the validation
 
-Click on the button ```Create```
+Click on ```Create```
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage3.png)
 
@@ -30,9 +30,9 @@ d) The storage is now created
 e) Create the blob storage
 
 1. At the left, activate the ```Blobs``` section
-1. Click on the ```+Container``` button
+1. Click on ```+Container```
 1. Specify the blob name
-1. Click on the ```Create```button
+1. Click on ```Create```
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage5.png)
 
