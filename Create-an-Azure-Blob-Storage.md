@@ -40,10 +40,10 @@ e) The blob is now created
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage6.png)
 
-f) Enabled the soft delete
+f) Enable the soft delete
 
-It is recommended to enabled the ``soft delete``` feature.
-You will be able to recover a deleted file by mistake.
+It is recommended to enable the ``soft delete``` feature.
+You will be able to recover any deleted file by mistake.
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage7.png)
 
