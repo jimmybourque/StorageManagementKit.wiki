@@ -4,7 +4,7 @@ An Azure Storage account must have a global unique name for all existing ones.
 
 a) Go to the storage accounts section
 
-Then, click on the ```Add``` button
+Then, click on the ```+Add``` button
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage1.png)
 
@@ -30,7 +30,8 @@ d) The storage is now created
 e) Create the blob storage
 
 1. At the left, activate the ```Blobs``` section
-1. Click on the ```Create``` button
+1. Click on the ```+Container``` button
 1. Specify the blob name
+1. Click on the ```Create```button
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage5.png)
