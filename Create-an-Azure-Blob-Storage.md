@@ -56,3 +56,5 @@ The copy utility will need the connection string to connect your blob.
 h) Create a json file with this payload
 
 Replace the data with your connection string
+
+> ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage9.png)
