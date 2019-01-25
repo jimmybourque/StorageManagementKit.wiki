@@ -42,7 +42,7 @@ e) The blob is now created
 
 f) Enable the soft delete
 
-It is recommended to enable the ``soft delete``` feature.
+It is recommended to enable the ```soft delete``` feature.
 You will be able to recover any deleted file by mistake.
 Click on ```Enabled``` and ```Save```.
 
