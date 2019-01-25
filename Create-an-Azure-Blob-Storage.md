@@ -42,8 +42,8 @@ e) The blob is now created
 
 f) Enable the soft delete
 
-It is recommended to enable the ```soft delete``` feature.
-You will be able to recover any deleted file by mistake.
+It is recommended to enable the ```soft delete``` feature. You will be able to recover any deleted file by mistake.
+
 Click on ```Enabled``` and ```Save```.
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage7.png)
@@ -59,3 +59,5 @@ h) Create a json file with this payload
 Write your connection string as follow:
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage9.png)
+
+This file will be used for both parameters ```/SrcApiKey``` or ```/DstApiKey'''.
