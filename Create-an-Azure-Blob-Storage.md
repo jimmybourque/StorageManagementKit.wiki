@@ -44,6 +44,7 @@ f) Enable the soft delete
 
 It is recommended to enable the ``soft delete``` feature.
 You will be able to recover any deleted file by mistake.
+Click on ```Enabled``` and ```Save```.
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage7.png)
 
