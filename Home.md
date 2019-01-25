@@ -2,7 +2,7 @@
 
 The storage software kit allows you to move the content between many file storage. It can recover specific file from the an encrypted backup. The kit is designed to ensure a secure way to manage your backup. You keep the encryption key on your side; never in the cloud. Your files are never sent to a cloud service without being encrypted. Then, if your cloud service account is hijacked, your files would not be exposed in clear text.
 
-The kit integrates cloud services of _Google Cloud Storage_, _Azure Blob_ and _Amazon Bucket_. The organic architecture allows you to add a non supported yet of source or destination.
+The kit integrates cloud services of _Google_, _Azure_ and _Amazon_. The organic architecture allows you to add a non supported yet of source or destination.
 
 To compile the source code, you must install .Net Core 2.1
 
