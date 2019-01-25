@@ -64,7 +64,7 @@ To store your files in AWS, create a [bucket](https://github.com/jimmybourque/St
 dotnet smkcopy.dll /src=local /srcpath=D:\ /dst=abs /dstpath=myblobname /dstapikey=my_connectionstring_file /transform=secure /cryptokey=my_key.dat`
 ```
 
-To store your files into an Azure Blob, create a [blob](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-S3-bucket) and create a [service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-AWS-service-account) and create you connection string file to access your blob by using the copy utility.
+To store your files into an Azure Blob, create a [blob](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-Azure-Blob-Storage) and create you connection string file to access your blob by using the copy utility.
 
 ## Example
 ![Run sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkCopyRunSample1.png) 
