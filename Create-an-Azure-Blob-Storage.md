@@ -24,3 +24,5 @@ Click on the button ```Create```
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage3.png)
 
 d) Enable the versioning (strongly recommended)
+
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage4.png)
