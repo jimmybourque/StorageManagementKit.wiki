@@ -40,13 +40,18 @@ e) The blob is now created
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage6.png)
 
-f) Activate the versionning
+f) Activate the soft delete
 
-It is recommended to enabled the soft delete feature.
+It is recommended to enabled the ``soft delete``` feature.
 You will be able to recover a deleted file by mistake.
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage7.png)
 
 g) Retrieve the access key
 
+The copy utility will need the access key to connect your blob.
+
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage8.png)
+
+
+h)
