@@ -23,6 +23,10 @@ Click on the button ```Create```
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage3.png)
 
-d) Enable the versioning (strongly recommended)
+d) The storage is now created
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage4.png)
+
+e) The storage is now created
+
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage5.png)
