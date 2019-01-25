@@ -47,11 +47,12 @@ You will be able to recover a deleted file by mistake.
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage7.png)
 
-g) Retrieve the access key
+g) Retrieve the connection string of your storage account
 
-The copy utility will need the access key to connect your blob.
+The copy utility will need the connection string to connect your blob.
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage8.png)
 
+h) Create a json file with this payload
 
-h)
+Replace the data with your connection string
