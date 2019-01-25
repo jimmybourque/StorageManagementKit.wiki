@@ -17,7 +17,9 @@ b) Blob Storage configuration
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage2.png)
 
-c) Provide a bucket name
+c) Create the storage after the validation
+
+Click on the button ```Create```
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage3.png)
 
