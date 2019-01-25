@@ -45,6 +45,8 @@ To define the region, you need to fill the value in according to the bucket loca
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountServiceRegion.png) 
 
+This file will be used for both parameters ```/SrcApiKey``` or ```/DstApiKey```.
+
 g) Your user is created
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateAccountService7.png) 
