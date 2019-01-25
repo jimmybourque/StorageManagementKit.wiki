@@ -40,6 +40,10 @@ e) The blob is now created
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage6.png)
 
+f) Activate the versionning
+
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage7.png)
+
+g) Retrieve the access key
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage8.png)
