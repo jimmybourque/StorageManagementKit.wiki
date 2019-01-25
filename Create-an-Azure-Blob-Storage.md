@@ -12,7 +12,7 @@ b) Blob Storage configuration
 
 1. Define a global unique name for you storage account.
 1. Choose the location where the files will be stored.
-1. I recommend to use the cool access tier for a backup strategy. Read the [documentation](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blob-storage-tiers) to find the appropriate access tier for you.
+1. Using the cool access tier is a good choice for a backup strategy. Read the [documentation](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blob-storage-tiers) to find the appropriate access tier for you.
 1. Click on ```Review + Create```
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage2.png)
@@ -41,6 +41,9 @@ e) The blob is now created
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage6.png)
 
 f) Activate the versionning
+
+It is recommended to enabled the soft delete feature.
+You will be able to recover a deleted file by mistake.
 
 > ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage7.png)
 
