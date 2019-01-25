@@ -36,11 +36,8 @@ e) Create the blob storage
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage5.png)
 
-e) Create the blob storage
-
-1. At the left, activate the ```Blobs``` section
-1. Click on the ```+Container``` button
-1. Specify the blob name
-1. Click on the ```Create```button
+e) The blob is now created
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage6.png)
+
+![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/ABS_CreateBlobStorage7.png)
