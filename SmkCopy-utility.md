@@ -60,6 +60,8 @@ To store your files in AWS, create a [bucket](https://github.com/jimmybourque/St
 
 ### Scenario 5 - Using Azure Blob
 
+Backup an on-prem server or a personal computer to an Azure Blob
+
 ```
 dotnet smkcopy.dll /src=local /srcpath=D:\ /dst=abs /dstpath=myblobname /dstapikey=my_connectionstring_file /transform=secure /cryptokey=my_key.dat
 ```
