@@ -1,4 +1,4 @@
-The recover utility gives you a way to restore a file stored in a bucket. If you enable the object versioning in your bucket configuration you will be able to recover a specific version. Operations are securely done because, the object must be encrypted in the cloud storage service and only decrypted on the client-side.
+The recover utility gives you a way to restore a file stored in a bucket. If you enable the object versioning in your bucket configuration you will be able to recover a specific version. Operations are done securely because, the object must be encrypted in the cloud storage service and only decrypted on the client-side.
 
 ## Architecture
 
