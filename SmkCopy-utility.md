@@ -1,10 +1,10 @@
-The copy utility is allowing you to move the content from a file storage to another one. Which this tool, you can backup your files from an on-premise file server or from a personal computer to a cloud based storage solution and vice-versa. Operations are securely done without storing any non secured file. Files can be securely stored with a client-side encryption.
+The utility copy is allowing you to move the content from one storage file to another one. With this tool, you can make a backup with your files from an on-premise file server or from a personal computer to a cloud based storage solution and vice-versa. Operations are done securely without storing any non-secured file. Files can be securely stored with a client-side encryption.
 
 ## Architecture
 
 The "Copy" utility has a flexible architecture :
 
-1. You have a repository like as a folder or a bucket located in a cloud storage
+1. You have a repository such as a folder or a bucket located in a cloud storage
 1. The source is now identified
 1. Determines if you want to encrypt or decrypt objects into the destination
 1. You have a repository located in a folder or a cloud storage
@@ -12,7 +12,7 @@ The "Copy" utility has a flexible architecture :
 
 ![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkCopyOrganicArchitecture.png) 
 
-By example, you can use this utility for a backup strategy solution or a file server synchronization tool. Otherwise, you could use it to recover a backup from the a cloud storage. By using the command line arguments, you can choose the source, the transformation and the destination as you need.
+For example, you can use this utility for a backup strategy solution or a file server synchronization tool. Otherwise, you could use it to recover a backup from the cloud storage. By using the command line arguments, you can choose the source, the transformation and the destination as you need.
 
 
 Use the command line to get the detailed help
@@ -26,7 +26,7 @@ Use the command line to get the detailed help
 
 ## Strategies
 
-> The copy utility is not designed to set cloud services for both source and destination at the same time.
+> The utility copy is not designed to set cloud services for both source and destination at the same time.
 
 ### Scenario 1 - Using Google Cloud Storage
 ![Flow local to GCS](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkCopyFlowLocalToGCS.png) 
@@ -66,14 +66,14 @@ Backup an on-prem server or a personal computer to an Azure Blob
 dotnet smkcopy.dll /src=local /srcpath=D:\ /dst=abs /dstpath=myblobname /dstapikey=my_connectionstring_file /transform=secure /cryptokey=my_key.dat
 ```
 
-To store your files into an Azure Blob, create a [blob](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-Azure-Blob-Storage) and create your connection string file to access your blob by using the copy utility.
+To store your files into an Azure Blob, create a [blob](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-Azure-Blob-Storage) and create your connection string file to access your blob by using the utility copy.
 
 ## Example
 ![Run sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/SmkCopyRunSample1.png) 
 
 ## Please note this..
-1. A folder named .smk-hive will be created. If you delete it, the copy utility will copy all files on the next run and recreate it. Don't delete it!
-1. If you create a folder _smk-bin at the root of the folder, it will be ignored by the copy process. This folder can be used to stored the Storage Management Kit bins and logs files.
+1. A folder named .smk-hive will be created. If you delete it, the utility copy will copy all files on the next run and recreate it. Don't delete it!
+1. If you create a folder _smk-bin at the root of the folder, it will be ignored by the copy process. This folder can be used to store the Storage Management Kit bins and log files.
 
 ![Folder sample](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/FolderSample.png) 
 
