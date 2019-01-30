@@ -1,14 +1,14 @@
 ## Storage Management Kit
 
-The storage software kit allows you to move the content between many file storage. It can recover specific file from the an encrypted backup. The kit is designed to ensure a secure way to manage your backup. You keep the encryption key on your side; never in the cloud. Your files are never sent to a cloud service without being encrypted. Then, if your cloud service account is hijacked, your files would not be exposed in clear text.
+The storage software kit allows you to move the content between many storage files. It can recover specific files from the an encrypted backup. The kit is designed to ensure a secure way to manage your backup. You keep the encryption key by your side; never in the cloud. Your files are never sent to a cloud service without being encrypted. Then, if your cloud service account is hacked, your files would not be exposed in an understandable text.
 
-The kit integrates cloud services of _Google_, _Azure_ and _Amazon_. The organic architecture allows you to add a non supported yet of source or destination.
+The kit integrates the cloud services of _Google_, _Azure_ and _Amazon_. The organic architecture does not allow you to add a non-supported source or destination yet.
 
 To compile the source code, you must install .Net Core 2.1
 
 ## Integrations
 
-Tools included in this kit supports these cloud storage services :
+Tools included in this kit support these cloud storage services :
 
 1. [Google Cloud Storage](https://cloud.google.com/storage) by using buckets
 2. [Amazon S3](https://aws.amazon.com/s3/) by using buckets
