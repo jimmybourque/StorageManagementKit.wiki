@@ -2,7 +2,7 @@ This tutorial explains how to create a bucket with Amazon S3.
 
 Create an account on [Amazon](https://aws.amazon.com/free). By creating your first account, you will have access to free resources. You must use your credit card to complete the registration. Be careful, a lot of resources are not free.
 
-An Amazon bucket must have a global unique name for all existing ones.
+An Amazon bucket must have a unique global name for all existing ones.
 
 a) Go to the S3 section
 
@@ -28,4 +28,4 @@ f) Complete the creation
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreateBucket6.png)
 
-Your bucket is now created. It's now the time to [create a policy](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-AWS-policy-to-access-a-bucket) to allow access to the bucket.
+Your bucket is now created. It's now time to [create a policy](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-AWS-policy-to-access-a-bucket) to allow access to the bucket.
