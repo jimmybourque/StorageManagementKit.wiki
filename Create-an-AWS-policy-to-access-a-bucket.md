@@ -10,7 +10,7 @@ Click on the services link, and type ```IAM``` to access the user and policies s
 
 b) Create a service account
 
-At the left, click on ```Policies``` and then, on the ```Create policy```.
+On the left, click on ```Policies``` and then, on the ```Create policy```.
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy2.png) 
 
@@ -34,9 +34,9 @@ e) The configuration should look like this
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy6.png) 
 
-Then, click on the ```Preview Policy```
+Then, click on ```Preview Policy```
 
-f) Define the policy name
+f) Define the name of the policy
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy7.png) 
 
@@ -46,4 +46,4 @@ g) You can find your policy by filling its name in the filter box
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/AWS_CreatePolicy8.png) 
 
-h) It's the time to create your [service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-AWS-service-account)
+h) It's time to create your [service account](https://github.com/jimmybourque/StorageManagementKit/wiki/Create-an-AWS-service-account)
