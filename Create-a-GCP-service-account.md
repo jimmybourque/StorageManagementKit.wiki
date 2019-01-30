@@ -1,6 +1,6 @@
 This tutorial explains how to create a service account with GCP
 
-Create an account on [Google Cloud Platform](https://console.cloud.google.com). By creating your first account, you will get free credits. You must use your credit card to complete the registration. Don't panic! It's just to confirm your identity. No charge will be billed on your credit card without activation the billing mode.
+Create an account on [Google Cloud Platform](https://console.cloud.google.com). By creating your first account, you will get free credits. You must use your credit card to complete the registration. Don't panic! It's just to confirm your identity. No charge will be billed to your credit card without activating the billing mode.
 
 a) After you created your account, access the service account section:
 
@@ -16,7 +16,7 @@ c) Provide a name for your account
 
 ![](https://github.com/jimmybourque/StorageManagementKit/blob/master/Doc/Images/GCP_CreateAccountService3.png) 
 
-Keep the service account ID. You will need this one to configure the bucket access.
+Save the service account ID. You will need it to configure the bucket access.
 
 d) Click on ```continue``` without any permission
 
