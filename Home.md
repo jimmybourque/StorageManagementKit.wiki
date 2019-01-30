@@ -5,6 +5,7 @@ The storage software kit allows you to move the content between many storage fil
 The kit integrates the cloud services of _Google_, _Azure_ and _Amazon_. The organic architecture does not allow you to add a non-supported source or destination yet.
 
 To compile the source code, you must install .Net Core 2.1
+Or, download the [last release](https://github.com/jimmybourque/StorageManagementKit/releases)
 
 ## Integrations
 
